@@ -1,1 +1,1 @@
-# DATA_CAPSTONE
+# Coursera-Capstone
